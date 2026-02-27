@@ -1,0 +1,5 @@
+{
+  "name": "PowerLeak – Smart Energy Waste Simulator",
+  "description": "A futuristic dashboard for real-time household energy simulation, tracking consumption, cost, and carbon footprint.",
+  "requestFramePermissions": []
+}
